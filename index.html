@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Birthday Surprise 🎂</title>
+    <link href="https://fonts.googleapis.com/css2?family=Pacifico&family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<audio id="music" loop>
+    <source src="lagu monokrom.mp3" type="audio/mp3">
+
+
+<div id="cover">
+    <div class="gift">🎁</div>
+    <h1>Ada kejutan untukmu</h1>
+    <p>Klik tombol untuk membuka hadiah</p>
+    <button onclick="startBirthday()">Buka Hadiah 🎁</button>
+</div>
+
+<div id="content">
+    <div class="stars">✨ ✨ ✨</div>
+    <h1 class="title">Happy Birthday</h1>
+    <h2>Untuk Sepupuku ❤️</h2>
+    <div class="balloon">🎈 🎈 🎈 🎈</div>
+    <div class="cake">🎂</div>
+    <button onclick="blowCandle()">Tiup Lilin 🕯️</button>
+    <p id="message"></p>
+
+    <div class="photos">
+        <img src="foto2.png.jpeg" alt="">
+        <img src="foto8.png.jpeg" alt="">
+        <img src="foto9.png.jpeg" alt="">
+    </div>
+
+    <div class="music-control">
+        <button onclick="playMusic()">🎵 Play</button>
+        <button onclick="pauseMusic()">⏸ Pause</button>
+    </div>
+
+    <div id="firework">🎆 🎆 🎆</div>
+    <h2 id="finish">Semoga semua impianmu tercapai ❤️</h2>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
